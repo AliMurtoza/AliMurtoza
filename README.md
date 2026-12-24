@@ -103,6 +103,17 @@
 
 ## 📈 GitHub Stats
 
+<p align="center" style="width: 70%; margin: 0 auto;">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+            srcset="./profile-3d-contrib/profile-night-green.svg">
+    <source media="(prefers-color-scheme: light)"
+            srcset="./profile-3d-contrib/profile-green-animate.svg">
+    <img src="./profile-3d-contrib/profile-green-animate.svg"
+         alt="3D GitHub Contribution Graph">
+  </picture>
+</p>
+
 <p align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=AliMurtoza&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
